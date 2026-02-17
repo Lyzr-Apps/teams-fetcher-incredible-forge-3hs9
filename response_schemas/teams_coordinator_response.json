@@ -1,0 +1,62 @@
+{
+  "agent_name": "Teams Coordinator",
+  "agent_id": "69945d1561d07f743673335d",
+  "description": "Routes user queries to the appropriate sub-agent based on intent (contacts vs messages), coordinates responses, and presents aggregated results",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "response_type": "string",
+    "contacts": [
+      {
+        "name": "string",
+        "email": "string",
+        "role": "string",
+        "team": "string"
+      }
+    ],
+    "messages": [
+      {
+        "sender": "string",
+        "content": "string",
+        "timestamp": "string",
+        "channel": "string"
+      }
+    ],
+    "channels": [
+      {
+        "name": "string",
+        "team": "string",
+        "type": "string"
+      }
+    ],
+    "summary": "string"
+  },
+  "example_response": {
+    "response_type": "sample string",
+    "contacts": [
+      {
+        "name": "sample string",
+        "email": "sample string",
+        "role": "sample string",
+        "team": "sample string"
+      }
+    ],
+    "messages": [
+      {
+        "sender": "sample string",
+        "content": "sample string",
+        "timestamp": "sample string",
+        "channel": "sample string"
+      }
+    ],
+    "channels": [
+      {
+        "name": "sample string",
+        "team": "sample string",
+        "type": "sample string"
+      }
+    ],
+    "summary": "sample string"
+  }
+}

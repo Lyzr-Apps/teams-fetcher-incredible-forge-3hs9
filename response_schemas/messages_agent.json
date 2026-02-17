@@ -1,0 +1,25 @@
+{
+  "agent_name": "Messages Agent",
+  "agent_id": "69945d0293f56833122ab48d",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "messages": [
+      {
+        "sender": "string",
+        "content": "string",
+        "timestamp": "string",
+        "channel": "string"
+      }
+    ],
+    "channels": [
+      {
+        "name": "string",
+        "team": "string",
+        "type": "string"
+      }
+    ],
+    "summary": "string"
+  }
+}

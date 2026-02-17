@@ -1,0 +1,41 @@
+{
+  "app_name": "Teams Connect Hub",
+  "pattern": "manager-subagent",
+  "agents": {
+    "teams_coordinator": {
+      "agent_id": "69945d1561d07f743673335d",
+      "name": "Teams Coordinator",
+      "type": "manager",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "managed_agents": [
+        {
+          "agent_id": "69945d0161d07f743673335b",
+          "name": "Contacts Agent"
+        },
+        {
+          "agent_id": "69945d0293f56833122ab48d",
+          "name": "Messages Agent"
+        }
+      ]
+    },
+    "contacts_agent": {
+      "agent_id": "69945d0161d07f743673335b",
+      "name": "Contacts Agent",
+      "type": "sub-agent",
+      "provider": "Anthropic",
+      "model": "claude-sonnet-4-5",
+      "tools": ["MSTEAMS_LIST_MEMBERS", "MSTEAMS_LIST_TEAMS"]
+    },
+    "messages_agent": {
+      "agent_id": "69945d0293f56833122ab48d",
+      "name": "Messages Agent",
+      "type": "sub-agent",
+      "provider": "Google",
+      "model": "gemini-2.5-pro",
+      "tools": ["MSTEAMS_LIST_CHANNELS", "MSTEAMS_LIST_CHATS", "MSTEAMS_LIST_TEAMS"]
+    }
+  },
+  "primary_agent_id": "69945d1561d07f743673335d",
+  "tool_integrations": ["msteams"]
+}

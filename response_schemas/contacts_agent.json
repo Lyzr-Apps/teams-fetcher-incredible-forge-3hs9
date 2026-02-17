@@ -1,0 +1,18 @@
+{
+  "agent_name": "Contacts Agent",
+  "agent_id": "69945d0161d07f743673335b",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "contacts": [
+      {
+        "name": "string",
+        "email": "string",
+        "role": "string",
+        "team": "string"
+      }
+    ],
+    "summary": "string"
+  }
+}
